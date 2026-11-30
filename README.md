@@ -50,7 +50,6 @@ Areas of focus:
 ## 📫 Connect With Me
 
 - GitHub: [@JaviunM](https://github.com/JaviunM)
-- LinkedIn: Add your LinkedIn profile here.## Hi there 👋
 
 <!--
 **JaviunM/JaviunM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
